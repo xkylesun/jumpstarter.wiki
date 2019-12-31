@@ -1,6 +1,6 @@
 # Database Schema
 
-## users
+## `users`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key | 
@@ -17,13 +17,13 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
-## categories
+## `categories`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key | 
 | `cat_name` | string | not null |
 
-## projects 
+## `projects`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key | 
@@ -42,7 +42,7 @@
 * index on `creator_id`
 * index on `cat_id`
 
-## pledge_levels
+## `pledge_levels`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
@@ -57,7 +57,7 @@
 * `project_id` references `projects`
 * index on `project_id`
 
-## pledges
+## `pledges`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null |
@@ -71,7 +71,7 @@
 * `pledge_level_id` references `pledges`
 * index on [`backer_id`, `pledge_level_id`], unique: true
 
-## comments
+## `comments`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null |
@@ -86,7 +86,7 @@
 * index on `author_id`
 * index on `project_id`
 
-## saved_projects
+## `saved_projects`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null |

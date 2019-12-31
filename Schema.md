@@ -80,6 +80,7 @@
 | `body` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+| `parent_id` | integer | 
 
 * `author_id` references `users`
 * `project_id` references `projects`

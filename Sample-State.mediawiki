@@ -28,7 +28,7 @@
         city: "Oakland"
         country: "United States"
         pledgeAmount: 20000
-        funded: 5000
+        funded: 0
       }
     },
     users: {
@@ -48,6 +48,34 @@
         avatar: "s3.amazonaws.com/avatar/default.jpg"
         backedProjects: [1, 2]
       }
+    },
+    pledgeLevels: {
+      1: {
+        id: 1
+        amount: 1,
+        title: "Show Your Support",
+        description: "Back it because you believe in it."
+      },
+      2: {
+        id: 2
+        amount: 100,
+        quantity: 10,
+        remaining: 9,
+        title: "Gold Tier",
+        description: "Gold tier rewards",
+        estimatedDelivery: "2020-02-28",
+        shipTo: "United States"
+      },
+      3: {
+        id: 3
+        amount: 1000,
+        quantity: 2,
+        remaining: 1,
+        title: "Platinum Tier",
+        description: "Plat tier rewards",
+        estimatedDelivery: "2020-02-28",
+        shipTo: "Anywhere in the world"
+      }    
     }
   },
   ui: {

@@ -17,19 +17,13 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
-## `categories`
-| column name | data type | details |
-| --- | --- | --- |
-| `id` | integer | not null, primary key | 
-| `cat_name` | string | not null |
-
 ## `projects`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key | 
 | `title` | string | not null |
 | `creator_id` | integer | not null, indexed, foreign key |
-| `cat_id` | integer | not null, indexed, foreign key |
+| `category` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 | `due_date` | datetime | not null | 
@@ -38,9 +32,7 @@
 | `country` | string |
 
 * `creator_id` references `users`
-* `cat_id` references `categories`
 * index on `creator_id`
-* index on `cat_id`
 
 ## `pledge_levels`
 | column name | data type | details |

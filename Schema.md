@@ -42,6 +42,7 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `project_id` | integer | not null, indexed, foreign key |
+| `quantity` | integer | not null |
 | `amount` | integer | not null |
 | `currency` | string | not null |
 | `title` | string | not null |

@@ -18,7 +18,7 @@ Jumpstarter (name pending), a Kickstarter clone, is a crowd-funding platform ded
 ### 5. Search Project (01/13/2020, 1 day)
 * Users can search for other projects through category or project name
 
-### 6. Categories / Discover feature (04/10/2018, 2 days)
+### 6. Categories / Discover feature (01/14/2020, 2 days)
 * Users can explore project through a list of criterion
   * categories, location, sort-by-(date/location/funding/popularity, etc)
 

@@ -48,7 +48,6 @@
 | `title` | string | not null |
 | `description` | string | not null | 
 | `estimated_delivery` | datetime | not null |
-| `ship_to` | string | not null |
 
 * `project_id` references `projects`
 * index on `project_id`
@@ -83,7 +82,8 @@
 * index on `author_id`
 * index on `project_id`
 
-## `saved_projects`
+// TBD
+## `saved_projects` aka Follows
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null |

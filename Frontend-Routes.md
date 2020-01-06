@@ -16,7 +16,9 @@ The following routes, defined in App, will render components between NavBar and 
   * `UserProfileComponent`
 * `/settings`
   * `EditUserForm`
-* `/project/userId/project-name-in-hypens`
+* `/projects/userId/project-name-in-hypens`
   * `ProjectComponent`
 * `/start`
-  * `NewProjectForm`
+  * `NewProjectPrepForm / BackgroundCheckForm`
+* `/projects/userId/project-name-in-hypens/build`
+  * `NewProjectForm / EditProjectForm`

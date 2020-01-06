@@ -66,6 +66,8 @@
 * `pledge_level_id` references `pledges`
 * index on [`backer_id`, `pledge_level_id`], unique: true
 
+// TBD
+
 ## `comments`
 | column name | data type | details |
 | --- | --- | --- |
@@ -82,7 +84,6 @@
 * index on `author_id`
 * index on `project_id`
 
-// TBD
 ## `saved_projects` aka Follows
 | column name | data type | details |
 | --- | --- | --- |

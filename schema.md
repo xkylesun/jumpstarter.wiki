@@ -22,7 +22,7 @@
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key | 
-| `title` | string | not null |
+| `title` | string | not null, indexed |
 | `creator_id` | integer | not null, indexed, foreign key |
 | `category` | string | not null |
 | `created_at` | datetime | not null |
@@ -35,7 +35,7 @@
 | `country` | string |
 
 * `creator_id` references `users`
-* index on `creator_id`
+* index on `[creator_id, title]` unique: true
 
 ## `pledge_levels`
 | column name | data type | details |

@@ -28,7 +28,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 | `due_date` | datetime | not null | 
-| `body` | text |
+| `body` | text | not null |
 | `thumbnail` | string | not null |
 | `video_link` | string | not null |
 | `city` | string |

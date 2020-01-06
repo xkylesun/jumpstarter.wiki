@@ -10,16 +10,16 @@ Jumpstarter (name pending), a Kickstarter clone, is a crowd-funding platform ded
 
 ### 3. Projects (01/08/2020, 2 days)
 * All users can view projects
-* Logged-in user-creator can create/edit/delete projects
+* Logged-in user-creators can create/edit/delete projects
 
 ### 4. Backing projects & rewards (01/10/2020, 1 days)
-* Logged-in user-backer can back project (through creating pledges entries)
+* Logged-in user-backers can back project (through creating pledges entries)
 
 ### 5. Search Project (01/13/2020, 1 day)
 * Users can search for other projects through category or project name
 
 ### 6. Categories / Discover feature (04/10/2018, 2 days)
-* User can explore project through a list of criterion
+* Users can explore project through a list of criterion
   * categories, location, sort-by-(date/location/funding/popularity, etc)
 
 ### 7. Production README (01/16/2020, 1 days)

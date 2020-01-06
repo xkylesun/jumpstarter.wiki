@@ -5,7 +5,7 @@
 ## API Endpoints
 ### `users`
 * `POST /api/users` - sign up
-* `GET /api/users/:id` - returns the user information and backed projects (find by joins table pledges)
+* `GET /api/users/:id` - returns the user information and backed projects
 
 ### session
 * `POST /api/session` - log in
@@ -13,13 +13,12 @@
 
 ### projects
 * `GET /api/projects` - returns the newest 12 projects
-* `GET /api/projects/:id` - returns the project information
+* `GET /api/projects/:id` - returns the project information and corresponding pledge-levels
 * `POST /api/projects` - creates a project
 * `PATCH /api/projects/:id` - edit a project
 * `DELETE /api/projects/:id` - remove a project
 
 ### pledge-levels
-* `GET /api/pledge-levels` - returns all pledges for a project
 * `POST /api/pledge-levels` - creates a pledge-level
 * `PATCH /api/pledge-levels/:id` - edit a pledge-level
 * `DELETE /api/pledge-levels/:id` - remove a pledge-level

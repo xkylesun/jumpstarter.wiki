@@ -1,5 +1,5 @@
 # MVP List
-Jumpstarter (name pending), a Kickstarter clone, is a crowd-funding platform dedicated to connect creators who lack funding to realize project ideas with backers who are willing to support creativity financially. In return to supporting the project, backers may receive appreciation from creators and/or actual products from successful project initiations.
+Jumpstarter (name pending), a Kickstarter clone, is a crowd-funding platform dedicated to connect creators who lack funding to realize project ideas with backers who are willing to support creativity financially. In return for supporting the project, backers may receive appreciation from creators and/or actual products (aka rewards) from successful project initiations.
 
 ### 1. Hosting on Heroku (01/08/2020)
 

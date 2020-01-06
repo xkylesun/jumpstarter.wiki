@@ -55,7 +55,7 @@
 ## `pledges`
 | column name | data type | details |
 | --- | --- | --- |
-| `id` | integer | not null |
+| `id` | integer | not null, primary key  |
 | `backer_id` | integer | not null, indexed, foreign key |
 | `pledge_level_id` | integer | not null, indexed, foreign key |
 | `quantity` | integer | not null |
@@ -71,7 +71,7 @@
 ## `comments`
 | column name | data type | details |
 | --- | --- | --- |
-| `id` | integer | not null |
+| `id` | integer | not null, primary key  |
 | `author_id` | integer | not null, indexed, foreign key |
 | `project_id` | integer | not null, indexed, foreign key |
 | `body` | string | not null |
@@ -83,15 +83,3 @@
 * `project_id` references `projects`
 * index on `author_id`
 * index on `project_id`
-
-## `saved_projects` aka Follows
-| column name | data type | details |
-| --- | --- | --- |
-| `id` | integer | not null |
-| `user_id` | integer | not null, indexed, foreign key |
-| `project_id` | integer | not null, indexed, foreign key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-* `user_id` references `users`
-* `project_id` references `projects`
-* index on [`user_id`, `project_id`], unique: true

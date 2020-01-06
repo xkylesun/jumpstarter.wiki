@@ -3,32 +3,32 @@
     projects: {
       1: {
         id: 101,
-        title: "The world's first KS project"
+        title: "The world's first KS project",
         creatorId: 1,
-        category: "Technology"
-        createdAt: "2020-01-01 12:00:00"
-        updateAt: "2020-01-01 12:00:00"
-        dueDate: "2020-2-17 12:00:00"
+        category: "Technology",
+        createdAt: "2020-01-01 12:00:00",
+        updateAt: "2020-01-01 12:00:00",
+        dueDate: "2020-2-17 12:00:00",
         body: "Campaign body / project description",
-        thumbnail: "s3.amazonaws.com/images/01.jpg"
-        videoLink: "s3.amazonaws.com/videos/01.mp4"
-        city: "San Francisco"
-        country: "United States"
-        pledgeIds: [1,2,3]
-        pledgeAmount: 10000
+        thumbnail: "s3.amazonaws.com/images/01.jpg",
+        videoLink: "s3.amazonaws.com/videos/01.mp4",
+        city: "San Francisco",
+        country: "United States",
+        pledgeLevelIds: [1,2,3],
+        pledgeAmount: 10000,
         funded: 20000
       },
       2: {
         id: 2,
-        body: "The world's second KS project"
+        body: "The world's second KS project",
         creatorId: 2,
-        category: "Music"
-        dueDate: "2020-2-18 12:00:00"
-        thumbnail: "s3.amazonaws.com/images/02.jpg"
-        city: "Oakland"
-        country: "United States"
-        pledgeAmount: 20000
-        funded: 0
+        category: "Music",
+        dueDate: "2020-2-18 12:00:00",
+        thumbnail: "s3.amazonaws.com/images/02.jpg",
+        city: "Oakland",
+        country: "United States",
+        pledgeAmount: 20000,
+        funded: 10
       }
     },
     users: {
@@ -45,37 +45,45 @@
       3: {
         id: 3,
         name: "backer01",
-        avatar: "s3.amazonaws.com/avatar/default.jpg"
-        backedProjects: [1, 2]
+        avatar: "s3.amazonaws.com/avatar/default.jpg",
+        backedPledgeLevels: [1, 4]
       }
     },
     pledgeLevels: {
       1: {
-        id: 1
+        id: 1,
+        projectId: 1,
         amount: 1,
         title: "Show Your Support",
         description: "Back it because you believe in it."
       },
       2: {
-        id: 2
+        id: 2,
+        projectId: 1,
         amount: 100,
         quantity: 10,
         remaining: 9,
         title: "Gold Tier",
         description: "Gold tier rewards",
-        estimatedDelivery: "2020-02-28",
-        shipTo: "United States"
+        estimatedDelivery: "2020-02-28"
       },
       3: {
-        id: 3
+        id: 3,
+        projectId: 1,
         amount: 1000,
         quantity: 2,
         remaining: 1,
         title: "Platinum Tier",
         description: "Plat tier rewards",
-        estimatedDelivery: "2020-02-28",
-        shipTo: "Anywhere in the world"
-      }    
+        estimatedDelivery: "2020-02-28"
+      },   
+      4: {
+        id: 4,
+        projectId: 2,
+        amount: 10,
+        title: "Show Your Support",
+        description: "Please support us"
+      } 
     }
   },
   ui: {
@@ -83,6 +91,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    project: ["Title/Body/Date/etc cannot be blank"],
+    pledgeLevel: ["Title/Description/Amount cannot be blank"]
   },
   session: { currentUserId: 3 }
  }

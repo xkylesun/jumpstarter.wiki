@@ -19,10 +19,10 @@
 * `DELETE /api/projects/:id` - remove a project
 
 ### pledge-levels
-* `POST /api/pledge-levels` - creates a pledge-level
-* `PATCH /api/pledge-levels/:id` - edit a pledge-level
-* `DELETE /api/pledge-levels/:id` - remove a pledge-level
+* `POST /api/pledge_levels` - creates a pledge-level
+* `PATCH /api/pledge_levels/:id` - edit a pledge-level
+* `DELETE /api/pledge_levels/:id` - remove a pledge-level
 
 ### pledges
-* `POST /api/projects/:id/pledges` - backer backs a project (create a pledge)
+* `POST /api/pledges` - backer backs a project (create a pledge)
 

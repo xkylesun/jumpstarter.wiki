@@ -46,7 +46,7 @@
 | `rate` | integer | not null |
 | `title` | string | not null |
 | `description` | string | not null | 
-| `estimated_delivery` | datetime | not null |
+| `delivery date` | date | not null |
 
 * `project_id` references `projects`
 * index on `project_id`
@@ -63,7 +63,8 @@
 
 * `backer_id` references `users`
 * `pledge_level_id` references `pledges`
-* index on [`backer_id`, `pledge_level_id`], unique: true
+* index on `backer_id`
+* index on `pledge_level_id`
 
 // TBD
 

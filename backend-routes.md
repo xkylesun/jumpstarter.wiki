@@ -6,6 +6,7 @@
 ### `users`
 * `POST /api/users` - sign up
 * `GET /api/users/:id` - returns the user information and backed projects
+* `PATCH /api/users/:id` - update the user information
 
 ### session
 * `POST /api/session` - log in

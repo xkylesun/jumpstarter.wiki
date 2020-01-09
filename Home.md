@@ -1,8 +1,6 @@
 Welcome to the kickstarter wiki!
 
-[Link to Site](https://jumpstarter-ks.herokuapp.com/?#/)
-
-[Kickstarter (Jumpstarter)](https://github.com/xkylesun/kickstarter/wiki)
+[Jumpstarter (Kickstarter clone)](https://jumpstarter-ks.herokuapp.com/?#/)
 
 * [MVP list](https://github.com/xkylesun/kickstarter/wiki/mvp-list)
 * [Schema](https://github.com/xkylesun/kickstarter/wiki/schema)

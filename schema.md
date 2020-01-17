@@ -43,7 +43,7 @@
 | `minimum` | integer | not null |
 | `title` | string | not null |
 | `description` | string | not null | 
-| `estimated delivery` | string | not null |
+| `estimated delivery` | string |
 
 * `project_id` references `projects`
 * index on `project_id`

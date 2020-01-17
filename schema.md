@@ -12,8 +12,6 @@
 | `name` | string | not null |
 | `biography` | string |
 | `avatar` | string | 
-| `city` | string |
-| `country` | string |
 
 * index on `email`, unique: true
 * index on `session_token`, unique: true
@@ -23,30 +21,29 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key | 
 | `title` | string | not null, indexed |
+| `subtitle` | string | not null |
 | `creator_id` | integer | not null, indexed, foreign key |
 | `category` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 | `due_date` | datetime | not null | 
 | `body` | text | not null |
-| `thumbnail` | string | not null |
-| `video_link` | string | not null |
-| `city` | string |
-| `country` | string |
 
 * `creator_id` references `users`
 * index on `[creator_id, title]` unique: true
+* index on `category`
+* has_one_attached: image
 
-## `pledge_levels`
+## `rewards`
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `project_id` | integer | not null, indexed, foreign key |
-| `quantity` | integer | not null |
-| `rate` | integer | not null |
+| `quantity` | integer |
+| `minimum` | integer | not null |
 | `title` | string | not null |
 | `description` | string | not null | 
-| `delivery date` | date | not null |
+| `estimated delivery` | string | not null |
 
 * `project_id` references `projects`
 * index on `project_id`
@@ -56,15 +53,17 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key  |
 | `backer_id` | integer | not null, indexed, foreign key |
-| `pledge_level_id` | integer | not null, indexed, foreign key |
-| `quantity` | integer | not null |
+| `project_id` | integer | not null, indexed, foreign key |
+| `reward_id` | integer | not null, indexed, foreign key |
+| `amount` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `backer_id` references `users`
 * `pledge_level_id` references `pledges`
 * index on `backer_id`
-* index on `pledge_level_id`
+* index on `project_id`
+* index on `reward_id`
 
 // TBD
 
